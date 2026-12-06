@@ -28,3 +28,6 @@
 .glossary-clinical{border-top:1px solid var(--line);padding-top:10px}.glossary-clinical strong{display:block;color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.65px}
 .glossary-clinical p{font-size:12px;line-height:1.7;margin:5px 0}.glossary-detail{background:var(--surface);margin-top:12px;margin-bottom:0}.glossary-detail p{line-height:1.65}
 @media(max-width:950px){.glossary-grid{grid-template-columns:1fr}}@media(max-width:600px){.glossary-entry{padding:14px}}
+/* Keep sidebar scrollable while hiding its visible scrollbar across browsers. */
+.sidebar{scrollbar-width:none;-ms-overflow-style:none}
+.sidebar::-webkit-scrollbar{display:none;width:0;height:0}
